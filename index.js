@@ -117,8 +117,8 @@ client.on(Events.InteractionCreate, async (interaction) => {
       .setTitle("🛡️ Server Verifizierung")
       .setDescription("Klicke auf den Button unten, um dich zu verifizieren und Zugang zum Server zu erhalten.")
       .addFields(
-        { name: "ℹ️ Instructions", value: "Click the button below to gain access to the server." },
-        { name: "🔒 Server Security", value: "This verification helps protect the server from bots." },
+        { name: "ℹ️ Anleitung", value: "Klicke auf den Button unten um Zugang zum Server zu erhalten." },
+        { name: "🔒 Server Sicherheit", value: "Diese Verifizierung schützt den Server vor Bots." },
       )
       .setColor(0x5865f2)
       .setFooter({ text: "Powered by ElgrandeV2" })
